@@ -1,0 +1,24 @@
+# This file defines rules for renaming detected slot names for specific devices.
+# Only slots with names that EXACTLY match a rule will be renamed.
+
+device_name = "Adva R7 SH7"
+TS_1="Apple"
+TS_2="Mango"
+TS_3="Watermelon"
+TS_4="Grapes"
+TS_5="Banana"
+TS_6="Pineapple"
+TS_7="Orange"
+TS_8="Kiwi"
+TS_9="Peach"
+TS_10="Guava"
+TS_11="Lemon"
+TS_12="Dragonfruit"
+TS_13="Strawberry"
+TS_14="Blueberry"
+TS_15="Papaya"
+TS_16="Cherry"
+
+
+# Add more rules for other devices as needed
+
